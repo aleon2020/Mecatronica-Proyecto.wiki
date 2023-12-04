@@ -40,8 +40,8 @@ Posibles subapartados: "Pieza A, Pieza B, ..."
 
 # AUTORES
 
-* Santiago Fenés Guardia
+* [Santiago Fenés Guardia](https://github.com/santtfg)
 
-* Jorge Rando Hernández
+* [Jorge Rando Hernández](https://github.com/jorgerando)
 
-* Alberto León Luengo
+* [Alberto León Luengo](https://github.com/aleon2020)
