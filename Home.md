@@ -1,4 +1,4 @@
-# INTRODUCCIÓN
+# 1. Introduction
 
 "LOGO/IMAGEN DEL PROYECTO" (OPCIONAL)
 
@@ -6,13 +6,13 @@
 
 Posibles subapartados: "Primeras ideas"
 
-# MATERIALES
+# 2. Materials
 
 A continuación se muestra una tabla correspondiente a todos y cada uno de los materiales utilizados para realizar nuestro proyecto, además de una breve descripción de cada uno de ellos:
 
 "TABLA DE MATERIALES"
 
-# DISEÑO MECÁNICO
+# 3. Mechanical design
 
 "TEXTO"
 
@@ -20,25 +20,25 @@ Posibles subapartados: "Pieza A, Pieza B, ..."
 
 "IMAGENES PIEZAS-MATERIALES Y MODELOS 3D"
 
-# DISEÑO ELÉCTRICO
+# 4. Electric design
 
 "TEXTO"
 
 "IMAGEN ESQUEMA DEL CIRCUITO UTILIZADO (PLACA, SENSORES, ETC)"
 
-# DISEÑO SOFTWARE
+# 5. Software design
 
 "TEXTO"
 
 "DESCRIPCIÓN DE SNIPPETS DE CÓDIGO IMPORTANTES"
 
-# TESTS DE FUNCIONALIDAD
+# 6. Functionality tests
 
 "TEXTO"
 
 "IMÁGENES/GIFS DEL PROYECTO EN FUNCIONAMIENTO"
 
-# AUTORES
+# Authors
 
 * [Santiago Fenés Guardia](https://github.com/santtfg)
 
