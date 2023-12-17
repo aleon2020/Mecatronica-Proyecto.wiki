@@ -46,7 +46,8 @@ Below is a table corresponding to each and every one of the materials used to ca
 |-------------|-------------------|------|
 |Cartón pluma |Description1       |Price1|
 |Motor sin escobillas x2     |Description2       |Price2|
-|Controlador de Velocidad del Motor sin escobillas ESC          |...                |...   |
+|Controlador de Velocidad del Motor sin escobillas ESC  |...                |...   |
+|Flysky-transmisor de control remoto |
 |Total Price  |                   |X €   |
 
 IMPORTANT: The price of the materials is indicative, you are free to obtain the materials in the way you think best.
