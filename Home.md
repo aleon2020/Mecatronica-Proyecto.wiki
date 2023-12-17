@@ -60,9 +60,9 @@ The mechanical design of our vehicle consists of 3 large blocks:
 </p>
 
 <p align="center">
-  <img width="300" height="200" src="https://github.com/aleon2020/Mecatronica-Proyecto/blob/main/media/FreeCAD%20wiki%20images/Imagen%20Base%20Superior%20FreeCAD.png?raw=true/">
-  <img width="300" height="200" src="https://github.com/aleon2020/Mecatronica-Proyecto/blob/main/media/FreeCAD%20wiki%20images/Imagen%20Base%20FreeCAD.png?raw=true/">
-  <img width="300" height="200" src="https://github.com/aleon2020/Mecatronica-Proyecto/blob/main/media/FreeCAD%20wiki%20images/Imagen%20Base%20Inferior%20FreeCAD.png?raw=true/">
+  <img width="280" height="200" src="https://github.com/aleon2020/Mecatronica-Proyecto/blob/main/media/FreeCAD%20wiki%20images/Imagen%20Base%20Superior%20FreeCAD.png?raw=true/">
+  <img width="280" height="200" src="https://github.com/aleon2020/Mecatronica-Proyecto/blob/main/media/FreeCAD%20wiki%20images/Imagen%20Base%20FreeCAD.png?raw=true/">
+  <img width="280" height="200" src="https://github.com/aleon2020/Mecatronica-Proyecto/blob/main/media/FreeCAD%20wiki%20images/Imagen%20Base%20Inferior%20FreeCAD.png?raw=true/">
 </p>
 
 ### 3.2 Ailerons
