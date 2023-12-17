@@ -10,6 +10,12 @@ Firstly, we proposed as an idea the construction of an autonomous vehicle, which
 
 This idea was discarded in the first weeks of the course when we understood the complexity of the software that this type of system had, since we realized that the obstacle avoidance part always required a prior mapping of the room/place in which it was located, something that we consider quite complicated in terms of implementation.
 
+### 1.2 Second idea: Mobile / Wheeled cannon
+
+Once the idea of ​​the autonomous car was discarded, we changed the 'autonomous' concept to 'radio control', where the idea of ​​building a vehicle remained intact, with the only change that we had to be the ones who could drive it.
+
+Since the idea of ​​making a radio-controlled car was quite basic, we thought of making a base with four wheels, and on it, placing a cannon that could shoot light objects using a system of springs placed inside it. This idea was very nice in our head, but when trying to see how we could create the entire system regarding launching objects from the cannon, we discarded it.
+
 ## 2. Materials
 
 A continuación se muestra una tabla correspondiente a todos y cada uno de los materiales utilizados para realizar nuestro proyecto, además de una breve descripción de cada uno de ellos:
