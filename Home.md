@@ -1,10 +1,8 @@
 ## 1. Introduction
 
-"LOGO/IMAGEN DEL PROYECTO" (OPCIONAL)
+**Landspeeder** is a project carried out for the Mechatronics subject in the fourth year of the Robotics Software Engineering degree. The main objective of this project is to create a radio-controlled vehicle capable of simulating that it´s floating while moving using a propeller located in its center that inflates a small bag located at the bottom of the vehicle, which generates this buoyancy effect.
 
-"NOMBRE_PROYECTO" es el proyecto realizado para la asignatura de Mecatrónica, correspondiente al cuarto curso del grado en Ingeniería de Robótica Software. ...
-
-Posibles subapartados: "Primeras ideas"
+From the beginning, we both agreed on the idea of ​​building a vehicle, but since the term 'vehicle' could be expanded into many fields, we had to be more specific:
 
 ## 2. Materials
 
