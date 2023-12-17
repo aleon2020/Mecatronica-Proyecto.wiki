@@ -48,6 +48,7 @@ Below is a table corresponding to each and every one of the materials used to ca
 |Motor sin escobillas x2     |Description2       |Price2|
 |Controlador de Velocidad del Motor sin escobillas ESC  |...                |...   |
 |Flysky-transmisor de control remoto |
+|FS-iA6, 6 CANALES, 2,4G |
 |Total Price  |                   |X €   |
 
 IMPORTANT: The price of the materials is indicative, you are free to obtain the materials in the way you think best.
