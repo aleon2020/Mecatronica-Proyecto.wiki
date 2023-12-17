@@ -50,6 +50,7 @@ Below is a table corresponding to each and every one of the materials used to ca
 |Flysky-transmisor de control remoto |Mando para controlar el aerodeslizador|...   |
 |FS-iA6, 6 CANALES, 2,4G |Receptor remoto|...   |
 |Arduino UNO |Opcional|...   |
+|Bateria 1300 mAh 15 V|Suministro de energia |...   |
 |Total Price  |                   |X €   |
 
 IMPORTANT: The price of the materials is indicative, you are free to obtain the materials in the way you think best.
