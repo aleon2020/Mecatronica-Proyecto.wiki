@@ -44,12 +44,12 @@ Below is a table corresponding to each and every one of the materials used to ca
 
 |Material     |Description        |Price |
 |-------------|-------------------|------|
-|Cartón pluma |Description1       |Price1|
-|Motor sin escobillas x2     |Description2       |Price2|
-|Controlador de Velocidad del Motor sin escobillas ESC  |...                |...   |
-|Flysky-transmisor de control remoto |...                |...   |
-|FS-iA6, 6 CANALES, 2,4G |...                |...   |
-|Arduino UNO |...                |...   |
+|Cartón pluma |Bases y estructura del aerodeslizador|Price1|
+|Motor sin escobillas x2     |Propulsor principal y de aceleracion|Price2|
+|Controlador de Velocidad del Motor sin escobillas ESC  |Necesarios para controlar los motores sin escobillas |...   |
+|Flysky-transmisor de control remoto |Mando para controlar el aerodeslizador|...   |
+|FS-iA6, 6 CANALES, 2,4G |Receptor remoto|...   |
+|Arduino UNO |Opcional|...   |
 |Total Price  |                   |X €   |
 
 IMPORTANT: The price of the materials is indicative, you are free to obtain the materials in the way you think best.
