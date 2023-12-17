@@ -26,13 +26,13 @@ Starting from the idea of ​​a basic radio-controlled robot, we decided to re
 
 - And the second and last change we made were the wheels, which were replaced by a bag located at the bottom of the vehicle, which simulates that the structure of the vehicle is floating.
 
-Para ello, tomamos como inspiración el nombre y el diseño del Landspeeder de Luke Skywalker, que aparece en el episodio IV de la saga de Star Wars.
+To do this, we took as inspiration the name and design of Luke Skywalker's Landspeeder, which appears in episode IV of the Star Wars saga.
 
 <p align="center">
   <img src="https://github.com/aleon2020/Mecatronica-Proyecto/blob/main/media/Functionality%20tests%20and%20GIFs/Landspeeder.gif?raw=true/">
 </p>
 
-Dato friki: Este vehículo es el utilizado por Luke Skywalker, Obi Wan Kenobi y C-3P0 para ir a la cantina de Moss Eisley de Tatooine, donde conocen a Han Solo y Chewbacca para pedirles transporte y así poder rescatar a la princesa Leia.
+Geek fact: This vehicle is the one used by Luke Skywalker, Obi Wan Kenobi and C-3P0 to go to Moss Eisley's cantina on Tatooine, where they meet Han Solo and Chewbacca to ask them for transportation so they can rescue Princess Leia.
 
 ## 2. Materials
 
