@@ -56,13 +56,13 @@ The mechanical design of our vehicle consists of 3 large blocks:
 "BRIEF DESCRIPTION OF THE LOCATION OF THE PARTS"
 
 <p align="center">
-  <img width="900" height="700" src="https://github.com/aleon2020/Mecatronica-Proyecto/blob/main/media/Inkscape%20wiki%20images/Dimensiones%20Bases.png?raw=true/">
+  <img src="https://github.com/aleon2020/Mecatronica-Proyecto/blob/main/media/Inkscape%20wiki%20images/Dimensiones%20Bases.png?raw=true/">
 </p>
 
 <p align="center">
-  <img width="275" height="200" src="https://github.com/aleon2020/Mecatronica-Proyecto/blob/main/media/FreeCAD%20wiki%20images/Imagen%20Base%20Superior%20FreeCAD.png?raw=true/">
-  <img width="275" height="200" src="https://github.com/aleon2020/Mecatronica-Proyecto/blob/main/media/FreeCAD%20wiki%20images/Imagen%20Base%20FreeCAD.png?raw=true/">
-  <img width="275" height="200" src="https://github.com/aleon2020/Mecatronica-Proyecto/blob/main/media/FreeCAD%20wiki%20images/Imagen%20Base%20Inferior%20FreeCAD.png?raw=true/">
+  <img width="300" height="200" src="https://github.com/aleon2020/Mecatronica-Proyecto/blob/main/media/FreeCAD%20wiki%20images/Imagen%20Base%20Superior%20FreeCAD.png?raw=true/">
+  <img width="300" height="200" src="https://github.com/aleon2020/Mecatronica-Proyecto/blob/main/media/FreeCAD%20wiki%20images/Imagen%20Base%20FreeCAD.png?raw=true/">
+  <img width="300" height="200" src="https://github.com/aleon2020/Mecatronica-Proyecto/blob/main/media/FreeCAD%20wiki%20images/Imagen%20Base%20Inferior%20FreeCAD.png?raw=true/">
 </p>
 
 ### 3.2 Ailerons
