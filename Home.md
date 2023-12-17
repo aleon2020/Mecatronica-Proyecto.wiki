@@ -47,7 +47,7 @@ Below is a table corresponding to each and every one of the materials used to ca
 |Cartón pluma |Description1       |Price1|
 |Motor sin escobillas x2     |Description2       |Price2|
 |Controlador de Velocidad del Motor sin escobillas ESC  |...                |...   |
-|Flysky-transmisor de control remoto |
+|Flysky-transmisor de control remoto |...                |...   |
 |FS-iA6, 6 CANALES, 2,4G |...                |...   |
 |Arduino UNO |...                |...   |
 |Total Price  |                   |X €   |
