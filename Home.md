@@ -47,29 +47,53 @@ Below is a table corresponding to each and every one of the materials used to ca
 
 IMPORTANT: The price of the materials is indicative, you are free to obtain the materials in the way you think best.
 
-## 3. Mechanical design
+## 3.Mechanical design
 
-"TEXTO"
+The mechanical design of our vehicle consists of 3 large blocks:
 
-Posibles subapartados: "Pieza A, Pieza B, ..."
+### 3.1 Bases
 
-"IMAGENES PIEZAS-MATERIALES Y MODELOS 3D"
+"BRIEF DESCRIPTION OF THE LOCATION OF THE PARTS"
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-Proyecto/blob/main/media/Inkscape%20wiki%20images/Dimensiones%20Bases.png?raw=true/">
+</p>
+
+"FREECAD BASES IMAGE"
+
+### 3.2 Ailerons
+
+"BRIEF DESCRIPTION OF THE LOCATION OF THE PARTS"
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-Proyecto/blob/main/media/Inkscape%20wiki%20images/Dimensiones%20Alerones.png?raw=true/">
+</p>
+
+"IMAGE OF FREECAD SPOILERS"
+
+### 3.3 Cylinders
+
+"BRIEF DESCRIPTION OF THE LOCATION OF THE PARTS"
+
+"IMAGE DIMENSIONS OF INKSCAPE CYLINDERS"
+
+"IMAGE CYLINDERS IN FREECAD"
 
 ## 4. Electric design
 
-"TEXTO"
+"DESCRIPCIÓN"
 
 "IMAGEN ESQUEMA DEL CIRCUITO UTILIZADO (PLACA, SENSORES, ETC)"
 
 ## 5. Software design
 
-"TEXTO"
+"DESCRIPCIÓN"
 
-"DESCRIPCIÓN DE SNIPPETS DE CÓDIGO IMPORTANTES"
+"SNIPPETS DE CÓDIGO IMPORTANTES"
 
 ## 6. Functionality tests
 
-"TEXTO"
+Below are several videos referring to different tests carried out throughout the construction of our project, from initial operating tests to a demo of the complete vehicle already in operation:
 
 "IMÁGENES/GIFS DEL PROYECTO EN FUNCIONAMIENTO"
 
