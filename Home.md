@@ -16,6 +16,24 @@ Once the idea of ​​the autonomous car was discarded, we changed the 'autonom
 
 Since the idea of ​​making a radio-controlled car was quite basic, we thought of making a base with four wheels, and on it, placing a cannon that could shoot light objects using a system of springs placed inside it. This idea was very nice in our head, but when trying to see how we could create the entire system regarding launching objects from the cannon, we discarded it.
 
+### 1.3 Third idea: Hovercraft
+
+And finally, the concept with which we finally decided to carry out our project is a 'hovercraft'.
+
+Starting from the idea of ​​a basic radio-controlled robot, we decided to replace some parts to make it different:
+
+- A radio-controlled car moves using motors that turn its wheels, so we change the function of the motor to supply power to a propeller located in the central part of the vehicle so that it can ascend and not navigate at ground level.
+
+- And the second and last change we made were the wheels, which were replaced by a bag located at the bottom of the vehicle, which simulates that the structure of the vehicle is floating.
+
+Para ello, tomamos como inspiración el nombre y el diseño del Landspeeder de Luke Skywalker, que aparece en el episodio IV de la saga de Star Wars.
+
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-Proyecto/blob/main/media/Functionality%20tests%20and%20GIFs/Landspeeder.gif?raw=true/">
+</p>
+
+Dato friki: Este vehículo es el utilizado por Luke Skywalker, Obi Wan Kenobi y C-3P0 para ir a la cantina de Moss Eisley de Tatooine, donde conocen a Han Solo y Chewbacca para pedirles transporte y así poder rescatar a la princesa Leia.
+
 ## 2. Materials
 
 A continuación se muestra una tabla correspondiente a todos y cada uno de los materiales utilizados para realizar nuestro proyecto, además de una breve descripción de cada uno de ellos:
