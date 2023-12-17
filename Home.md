@@ -36,9 +36,16 @@ Geek fact: This vehicle is the one used by Luke Skywalker, Obi Wan Kenobi and C-
 
 ## 2. Materials
 
-A continuación se muestra una tabla correspondiente a todos y cada uno de los materiales utilizados para realizar nuestro proyecto, además de una breve descripción de cada uno de ellos:
+Below is a table corresponding to each and every one of the materials used to carry out our project, as well as a brief description of each of them:
 
-"TABLA DE MATERIALES"
+|Material     |Description        |Price |
+|-------------|-------------------|------|
+|Material1    |Description1       |Price1|
+|Material2    |Description2       |Price2|
+|...          |...                |...   |
+|Total Price  |                   |X €   |
+
+IMPORTANT: The price of the materials is indicative, you are free to obtain the materials in the way you think best.
 
 ## 3. Mechanical design
 
