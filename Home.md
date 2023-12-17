@@ -44,8 +44,8 @@ Below is a table corresponding to each and every one of the materials used to ca
 
 |Material     |Description        |Price |
 |-------------|-------------------|------|
-|Material1    |Description1       |Price1|
-|Material2    |Description2       |Price2|
+|Cartón pluma |Description1       |Price1|
+|Motor sin escobillas x2     |Description2       |Price2|
 |...          |...                |...   |
 |Total Price  |                   |X €   |
 
