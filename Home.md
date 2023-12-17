@@ -4,6 +4,12 @@
 
 From the beginning, we both agreed on the idea of ​​building a vehicle, but since the term 'vehicle' could be expanded into many fields, we had to be more specific:
 
+### 1.1 First idea: Autonomous car
+
+Firstly, we proposed as an idea the construction of an autonomous vehicle, which was capable of moving freely without any external agent having to act on it, and which also had the ability to avoid any obstacle that was placed in its path.
+
+This idea was discarded in the first weeks of the course when we understood the complexity of the software that this type of system had, since we realized that the obstacle avoidance part always required a prior mapping of the room/place in which it was located, something that we consider quite complicated in terms of implementation.
+
 ## 2. Materials
 
 A continuación se muestra una tabla correspondiente a todos y cada uno de los materiales utilizados para realizar nuestro proyecto, además de una breve descripción de cada uno de ellos:
