@@ -33,7 +33,7 @@ Starting from the idea of ​​a basic radio-controlled robot, we decided to re
 To do this, we took as inspiration the name and design of Luke Skywalker's Landspeeder, which appears in episode IV of the Star Wars saga.
 
 <p align="center">
-  <img src="https://github.com/aleon2020/Mecatronica-Proyecto/blob/main/media/Functionality%20tests%20and%20GIFs/Landspeeder.gif?raw=true/">
+  <img src="https://github.com/aleon2020/Mecatronica-Proyecto/blob/main/media/Functionality%20tests%20and%20GIFs/Landspeeder%20Star%20Wars.gif?raw=true/">
 </p>
 
 Geek fact: This vehicle is the one used by Luke Skywalker, Obi Wan Kenobi and C-3P0 to go to Moss Eisley's cantina on Tatooine, where they meet Han Solo and Chewbacca to ask them for transportation so they can rescue Princess Leia.
