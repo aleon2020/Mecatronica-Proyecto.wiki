@@ -85,7 +85,10 @@ The mechanical design of our vehicle consists of 3 large blocks:
 
 "IMAGE DIMENSIONS OF INKSCAPE CYLINDERS"
 
-"IMAGE CYLINDERS IN FREECAD"
+<p align="center">
+  <img width="280" height="200" src="https://github.com/aleon2020/Mecatronica-Proyecto/blob/main/media/FreeCAD%20wiki%20images/Imagen%20Cilindro%20FreeCAD.png?raw=true/">
+  <img width="280" height="200" src="https://github.com/aleon2020/Mecatronica-Proyecto/blob/main/media/FreeCAD%20wiki%20images/Imagen%20Tapa%20Cilindro%20FreeCAD.png?raw=true/">
+</p>
 
 ## 4. Electric design
 
