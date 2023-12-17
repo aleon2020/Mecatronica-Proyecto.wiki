@@ -73,7 +73,11 @@ The mechanical design of our vehicle consists of 3 large blocks:
   <img src="https://github.com/aleon2020/Mecatronica-Proyecto/blob/main/media/Inkscape%20wiki%20images/Dimensiones%20Alerones.png?raw=true/">
 </p>
 
-"IMAGE OF FREECAD SPOILERS"
+<p align="center">
+  <img width="280" height="200" src="https://github.com/aleon2020/Mecatronica-Proyecto/blob/main/media/FreeCAD%20wiki%20images/Imagen%20Cierre%20Aler%C3%B3n%20FreeCAD.png?raw=true/">
+  <img width="280" height="200" src="https://github.com/aleon2020/Mecatronica-Proyecto/blob/main/media/FreeCAD%20wiki%20images/Imagen%20Aler%C3%B3n%20FreeCAD.png?raw=true/">
+  <img width="280" height="200" src="https://github.com/aleon2020/Mecatronica-Proyecto/blob/main/media/FreeCAD%20wiki%20images/Imagen%20Palo%20Aler%C3%B3n%20FreeCAD.png?raw=true/">
+</p>
 
 ### 3.3 Cylinders
 
