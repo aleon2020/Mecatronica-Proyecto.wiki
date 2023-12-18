@@ -42,16 +42,17 @@ Geek fact: This vehicle is the one used by Luke Skywalker, Obi Wan Kenobi and C-
 
 Below is a table corresponding to each and every one of the materials used to carry out our project, as well as a brief description of each of them:
 
-|Material     |Description        |Price |
-|-------------|-------------------|------|
-|Cartón pluma |Bases y estructura del aerodeslizador|Price1|
-|Motor sin escobillas x2     |Propulsor principal y de aceleracion|Price2|
-|Controlador de Velocidad del Motor sin escobillas ESC  |Necesarios para controlar los motores sin escobillas |...   |
-|Flysky-transmisor de control remoto |Mando para controlar el aerodeslizador|...   |
-|FS-iA6, 6 CANALES, 2,4G |Receptor remoto|...   |
-|Arduino UNO |Opcional|...   |
-|Bateria 1300 mAh 15 V|Suministro de energia |...   |
-|Total Price  |                   |X €   |
+|Material                            |Description                                     |Price |
+|------------------------------------|------------------------------------------------|------|         
+|Foam board                          |Hovercraft structure                            |X €   |
+|Brushless motors                    |Acceleration main thruster (2 units)            |X €   |
+|Brushless ESC motor speed controller|Control brushless motors                        |X €   |
+|Fly-Sky remote control transmitter  |Control the hovercraft                          |X €   |
+|FS-iA6 receiver                     |Remote receiver (6 channels and 2,4 GHz)        |X €   |
+|Arduino UNO                         |Microcontroller                                 |X €   |
+|Battery                             |Provides power to the system (15 V and 1300 mAh)|X €   |
+|------------------------------------|------------------------------------------------|------| 
+|Total Price                         |                                                |X €   |
 
 IMPORTANT: The price of the materials is indicative, you are free to obtain the materials in the way you think best.
 
