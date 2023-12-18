@@ -51,7 +51,6 @@ Below is a table corresponding to each and every one of the materials used to ca
 |FS-iA6 receiver                     |Remote receiver (6 channels and 2,4 GHz)        |X €   |
 |Arduino UNO                         |Microcontroller                                 |X €   |
 |Battery                             |Provides power to the system (15 V and 1300 mAh)|X €   |
-|------------------------------------|------------------------------------------------|------| 
 |Total Price                         |                                                |X €   |
 
 IMPORTANT: The price of the materials is indicative, you are free to obtain the materials in the way you think best.
