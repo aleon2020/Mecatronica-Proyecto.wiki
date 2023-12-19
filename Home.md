@@ -61,7 +61,13 @@ The mechanical design of our vehicle consists of 3 large blocks:
 
 ### 3.1 Bases
 
-"BRIEF DESCRIPTION OF THE LOCATION OF THE PARTS"
+The bases form the main structure of the hovercraft. For our model we have used three different bases:
+
+The upper base is responsible for holding the entire wiring system used, in addition to the aileron located at the rear of it. This base has a large hole in its center, which is used to place the cylinder and its lid, and which, in turn, houses inside the propeller responsible for inflating the bag placed at the bottom, and thus generating the effect of desired buoyancy.
+
+The base (or intermediate base) is located inside the bag and its function is to close the bag so that air does not escape anywhere other than the holes in the lower base.
+
+Finally, the lower base is located at the bottom, attached to the intermediate base and the bag. This base has 3 much smaller holes compared to the one on the upper base, which are responsible for releasing the air once the bag has been completely filled. This is done due to principles of lift, since once the bag has been completely filled, by releasing the air that the propeller continues to produce from below, it prevents the bag from exploding and generates better movement of the vehicle.
 
 <p align="center">
   <img src="https://github.com/aleon2020/Mecatronica-Proyecto/blob/main/media/Inkscape%20wiki%20images/Dimensiones%20Bases.png?raw=true/">
