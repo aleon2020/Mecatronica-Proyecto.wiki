@@ -81,7 +81,7 @@ Finally, the lower base is located at the bottom, attached to the intermediate b
 
 ### 3.2 Ailerons
 
-"BRIEF DESCRIPTION OF THE LOCATION OF THE PARTS"
+The aileron is located at the rear of the upper base. This, in addition to being designed to give a more aesthetic touch to the hovercraft, has the function of balancing it while its in motion, achieving greater stabilization in turns and in any other movement that is going to be performed.
 
 <p align="center">
   <img src="https://github.com/aleon2020/Mecatronica-Proyecto/blob/main/media/Inkscape%20wiki%20images/Dimensiones%20Alerones.png?raw=true/">
