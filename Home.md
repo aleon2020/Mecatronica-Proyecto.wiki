@@ -88,9 +88,9 @@ The aileron is located at the rear of the upper base. This, in addition to being
 </p>
 
 <p align="center">
-  <img width="280" height="200" src="https://github.com/aleon2020/Mecatronica-Proyecto/blob/main/media/FreeCAD%20wiki%20images/Imagen%20Cierre%20Aler%C3%B3n%20FreeCAD.png?raw=true/">
-  <img width="280" height="200" src="https://github.com/aleon2020/Mecatronica-Proyecto/blob/main/media/FreeCAD%20wiki%20images/Imagen%20Aler%C3%B3n%20FreeCAD.png?raw=true/">
-  <img width="280" height="200" src="https://github.com/aleon2020/Mecatronica-Proyecto/blob/main/media/FreeCAD%20wiki%20images/Imagen%20Palo%20Aler%C3%B3n%20FreeCAD.png?raw=true/">
+  <img width="280" height="200" src="https://github.com/aleon2020/Mecatronica-Proyecto/blob/main/media/FreeCAD%20wiki%20images/Imagen%20Plano%20Primario%20FreeCAD.png?raw=true/">
+  <img width="280" height="200" src="https://github.com/aleon2020/Mecatronica-Proyecto/blob/main/media/FreeCAD%20wiki%20images/Imagen%20Plano%20Secundario%20FreeCAD.png?raw=true/">
+  <img width="280" height="200" src="https://github.com/aleon2020/Mecatronica-Proyecto/blob/main/media/FreeCAD%20wiki%20images/Imagen%20Placa%20Final%20FreeCAD.png?raw=true/">
 </p>
 
 ### 3.3 Cylinders
