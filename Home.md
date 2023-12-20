@@ -61,9 +61,10 @@ IMPORTANT: The price of the materials is indicative, you are free to obtain the 
 The hovercraft is a vehicle capable of supporting itself on a regular surface without being in contact with it itself.
 The hovercraft has two separate engines:
 - One in charge of support
-- Another person in charge of propulsion.
-Lift: The central engine is responsible for generating a downward jet of air that produces upward resistance (action and reaction) and generates a type of air cushion between the ground and the vehicle. This mattress supports the weight of the vehicle and acts as a shock absorber. The air passes over a skirt at the edges that helps stop pressurized air from escaping. This skirt serves to hermetically close the hovercraft and also allows it to adapt to somewhat more irregular terrain, as well as providing stability and maneuverability.
-Propulsion: The motor located at the rear of the hovercraft generates a horizontal jet of air that generates a force that propels the vehicle forward. Subsequently, to control the direction of air flow, a spoiler is placed behind the engine and depending on its inclination, the vehicle rotates in that direction.
+- Anotherin charge of propulsion.
+
+# Lift: The central engine is responsible for generating a downward jet of air that produces upward resistance (action and reaction) and generates a type of air cushion between the ground and the vehicle. This mattress supports the weight of the vehicle and acts as a shock absorber. The air passes over a skirt at the edges that helps stop pressurized air from escaping. This skirt serves to hermetically close the hovercraft and also allows it to adapt to somewhat more irregular terrain, as well as providing stability and maneuverability.
+#Propulsion: The motor located at the rear of the hovercraft generates a horizontal jet of air that generates a force that propels the vehicle forward. Subsequently, to control the direction of air flow, a spoiler is placed behind the engine and depending on its inclination, the vehicle rotates in that direction.
 
 
 ## 4.Mechanical design
