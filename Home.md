@@ -131,18 +131,18 @@ The interior of the cylinder is reserved for the propeller that provides propuls
   <img src="https://github.com/aleon2020/Mecatronica-Proyecto/blob/main/media/Functionality%20tests%20and%20GIFs/Esquema%20Circuito%20El%C3%A9ctrico.png?raw=true/">
 </p>
 
-This will be the hovercraft connection diagram. It is important to highlight.
+This will be the hovercraft connection diagram. It is important to highlight that:
 
-- Since we only have one battery, since the vehicle does not support much weight, we make a parallel connection to the motor controllers. The voltage will be the same but the intensity will be half, therefore the power will be half.
+- Since we only have one battery, the vehicle does not support much weight, we make a parallel connection to the motor controllers. The voltage will be the same but the intensity will be half, therefore the power will be half.
 
-- We have 2 three-phase brushless motors (used in drones or RC vehicles) they have 3 pins (one for each phase) that will be connected directly to the ESC controller. The ESC controller will be responsible for controlling the speed of the motor, since the motor is alternating current. This also has 3 pins. Two will be connected to the power supply and supply power to the motor, and the third to a corresponding channel on the receiver.
+- We have 2 three-phase brushless motors (used in drones or RC vehicles) they have 3 pins (one for each phase) that will be connected directly to the ESC controller. The ESC controller will be responsible for controlling the speed of the motor, since the motor is alternating current. This also has 3 pins. Two will be connected to the power supply and the motor, and the third to a corresponding channel on the receiver.
 
 - The FS-IA6B receiver has 6 channels and one power channel:
 
     - The VCC channel is to supply power to the receiver itself and is not required for its operation, since the power from the connected motors will already provide the power it needs.
-    - Channel 3 will be connected to the lift motor and will be controlled by raising and lowering the left joystick.
-    - Channel 2 will be connected to the propulsion motor and will be controlled with the right joystick when raising and lowering.
     - Channel 1 will be connected to the servo and controlled with the right joystick when moving from left to right.
+    - Channel 2 will be connected to the propulsion motor and will be controlled with the right joystick when raising and lowering.
+    - Channel 3 will be connected to the lift motor and will be controlled by raising and lowering the left joystick.
 
 <p align="center">
   <img src="https://github.com/aleon2020/Mecatronica-Proyecto/blob/main/media/Functionality%20tests%20and%20GIFs/Esquema%20Funcionalidad%20Mando.png?raw=true/">
