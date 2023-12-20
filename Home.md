@@ -68,8 +68,6 @@ Lift: The central engine is responsible for generating a downward jet of air tha
 
 Propulsion: The motor located at the rear of the hovercraft generates a horizontal jet of air that generates a force that propels the vehicle forward. Subsequently, to control the direction of air flow, an aileron is placed behind the engine and depending on its inclination, the vehicle rotates in that direction.
 
-![aleron](https://github.com/aleon2020/Mecatronica-Proyecto/assets/98589920/2329f50b-323b-49f9-9e0c-13f6d6ead7e3)
-
 <p align="center">
   <img src="https://github.com/aleon2020/Mecatronica-Proyecto/blob/main/media/aleron.jpg?raw=true/">
 </p>
