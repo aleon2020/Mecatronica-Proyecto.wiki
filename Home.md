@@ -130,6 +130,7 @@ The interior of the cylinder is reserved for the propeller that provides propuls
 </p>
 
 ## 5. Electric design
+![bitmap](https://github.com/aleon2020/Mecatronica-Proyecto/assets/98589920/1d35097b-7576-4206-8255-ab03c7aaa3d9)
 
 This will be the hovercraft connection diagram. It is important to highlight.
 - Since we only have one battery, since the vehicle does not support much weight, we make a parallel connection to the motor controllers. The voltage will be the same but the intensity will be half, therefore the power will be half.
