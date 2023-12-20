@@ -131,9 +131,6 @@ The interior of the cylinder is reserved for the propeller that provides propuls
 
 ## 5. Electric design
 
-"DESCRIPCIÓN"
-
-"IMAGEN ESQUEMA DEL CIRCUITO UTILIZADO (PLACA, SENSORES, ETC)"
 This will be the hovercraft connection diagram. It is important to highlight.
 - Since we only have one battery, since the vehicle does not support much weight, we make a parallel connection to the motor controllers. The voltage will be the same but the intensity will be half, therefore the power will be half.
 - We have 2 three-phase brushless motors (used in drones or RC vehicles) they have 3 pins (one for each phase) that will be connected directly to the ESC controller. The ESC controller will be responsible for controlling the speed of the motor, since the motor is alternating current. This also has 3 pins. Two will be connected to the power supply and supply power to the motor, and the third to a corresponding channel on the receiver.
