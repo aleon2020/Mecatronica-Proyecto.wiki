@@ -141,6 +141,8 @@ This will be the hovercraft connection diagram. It is important to highlight.
     - Channel 2 will be connected to the propulsion motor and will be controlled with the right joystick when raising and lowering.
     - Channel 1 will be connected to the servo and controlled with the right joystick when moving from left to right.
 
+![canales](https://github.com/aleon2020/Mecatronica-Proyecto/assets/98589920/fe833839-f6e6-420e-81a7-9443fd5907fc)
+
 ## 6. Software design
 
 "DESCRIPCIÓN"
