@@ -148,21 +148,13 @@ This will be the hovercraft connection diagram. It is important to highlight tha
   <img src="https://github.com/aleon2020/Mecatronica-Proyecto/blob/main/media/Functionality%20tests%20and%20GIFs/Esquema%20Funcionalidad%20Mando.png?raw=true/">
 </p>
 
-## 6. Software design
-
-"DESCRIPCIÓN"
-
-"SNIPPETS DE CÓDIGO IMPORTANTES"
-
-## 7. Functionality tests
+## 6. Functionality tests
 
 Below are several videos referring to different tests carried out throughout the construction of our project, from initial operating tests to a demo of the complete vehicle already in operation:
 
-### 7.1 Propulsion test
+### 6.1 Propulsion test
 
 https://github.com/aleon2020/Mecatronica-Proyecto/assets/90764564/d1d007a0-1ed6-42dc-8d24-751b28baead0
-
-...
 
 ## Authors
 
