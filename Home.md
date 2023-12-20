@@ -70,6 +70,10 @@ Propulsion: The motor located at the rear of the hovercraft generates a horizont
 
 ![aleron](https://github.com/aleon2020/Mecatronica-Proyecto/assets/98589920/2329f50b-323b-49f9-9e0c-13f6d6ead7e3)
 
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-Proyecto/blob/main/media/aleron.jpg?raw=true/">
+</p>
+
 ## 4.Mechanical design
 
 The mechanical design of our vehicle consists of 3 large blocks:
