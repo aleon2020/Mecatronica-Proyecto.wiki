@@ -125,9 +125,7 @@ The interior of the cylinder is reserved for the propeller that provides propuls
 
 ## 5. Electric design
 
-<p align="center">
-  ![bitmap](https://github.com/aleon2020/Mecatronica-Proyecto/assets/98589920/1d35097b-7576-4206-8255-ab03c7aaa3d9)
-</p>
+![bitmap](https://github.com/aleon2020/Mecatronica-Proyecto/assets/98589920/1d35097b-7576-4206-8255-ab03c7aaa3d9)
 
 This will be the hovercraft connection diagram. It is important to highlight.
 
@@ -154,7 +152,7 @@ This will be the hovercraft connection diagram. It is important to highlight.
 
 Below are several videos referring to different tests carried out throughout the construction of our project, from initial operating tests to a demo of the complete vehicle already in operation:
 
-### 6.1 Propulsion test
+### 7.1 Propulsion test
 
 https://github.com/aleon2020/Mecatronica-Proyecto/assets/90764564/d1d007a0-1ed6-42dc-8d24-751b28baead0
 
