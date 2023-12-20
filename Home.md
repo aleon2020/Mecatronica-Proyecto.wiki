@@ -42,18 +42,14 @@ Geek fact: This vehicle is the one used by Luke Skywalker, Obi Wan Kenobi and C-
 
 Below is a table corresponding to each and every one of the materials used to carry out our project, as well as a brief description of each of them:
 
-|Material                            |Description                                     |Price |
-|------------------------------------|------------------------------------------------|------|         
-|Foam board                          |Hovercraft structure                            |X €   |
-|Brushless motors                    |Acceleration main thruster (2 units)            |X €   |
-|Brushless ESC motor speed controller|Control brushless motors                        |X €   |
-|Fly-Sky remote control transmitter  |Control the hovercraft                          |X €   |
-|FS-iA6 receiver                     |Remote receiver (6 channels and 2,4 GHz)        |X €   |
-|Arduino UNO                         |Microcontroller                                 |X €   |
-|Battery                             |Provides power to the system (15 V and 1300 mAh)|X €   |
-|Total Price                         |                                                |X €   |
-
-IMPORTANT: The price of the materials is indicative, you are free to obtain the materials in the way you think best.
+|Material                            |Description                                     |
+|------------------------------------|------------------------------------------------|         
+|Foam board                          |Hovercraft structure                            |
+|Brushless motors                    |Acceleration main thruster (2 units)            |
+|Brushless ESC motor speed controller|Control brushless motors                        |
+|Fly-Sky remote control transmitter  |Control the hovercraft                          |
+|FS-iA6 receiver                     |Remote receiver (6 channels and 2,4 GHz)        |
+|Battery                             |Provides power to the system (15 V and 1300 mAh)|
 
 ## 3. Theoretical operation
 
@@ -61,9 +57,6 @@ IMPORTANT: The price of the materials is indicative, you are free to obtain the 
   <img src="https://github.com/aleon2020/Mecatronica-Proyecto/assets/98589920/596a6077-07cc-4f17-8814-d40506a08438?raw=true/">
 </p>
 
-
-
- 
 The hovercraft is a vehicle capable of supporting itself on a regular surface without being in contact with it itself.
 The hovercraft has two separate engines:
 - One in charge of support
