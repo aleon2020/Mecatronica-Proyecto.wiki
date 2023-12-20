@@ -55,11 +55,22 @@ Below is a table corresponding to each and every one of the materials used to ca
 
 IMPORTANT: The price of the materials is indicative, you are free to obtain the materials in the way you think best.
 
-## 3.Mechanical design
+## 3. Theoretical operation
+
+ 
+The hovercraft is a vehicle capable of supporting itself on a regular surface without being in contact with it itself.
+The hovercraft has two separate engines:
+- One in charge of support
+- Another person in charge of propulsion.
+Lift: The central engine is responsible for generating a downward jet of air that produces upward resistance (action and reaction) and generates a type of air cushion between the ground and the vehicle. This mattress supports the weight of the vehicle and acts as a shock absorber. The air passes over a skirt at the edges that helps stop pressurized air from escaping. This skirt serves to hermetically close the hovercraft and also allows it to adapt to somewhat more irregular terrain, as well as providing stability and maneuverability.
+Propulsion: The motor located at the rear of the hovercraft generates a horizontal jet of air that generates a force that propels the vehicle forward. Subsequently, to control the direction of air flow, a spoiler is placed behind the engine and depending on its inclination, the vehicle rotates in that direction.
+
+
+## 4.Mechanical design
 
 The mechanical design of our vehicle consists of 3 large blocks:
 
-### 3.1 Bases
+### 4.1 Bases
 
 The bases form the main structure of the hovercraft. For our model we have used three different bases:
 
@@ -79,7 +90,7 @@ Finally, the lower base is located at the bottom, attached to the intermediate b
   <img width="280" height="200" src="https://github.com/aleon2020/Mecatronica-Proyecto/blob/main/media/FreeCAD%20wiki%20images/Imagen%20Base%20Inferior%20FreeCAD.png?raw=true/">
 </p>
 
-### 3.2 Ailerons
+### 4.2 Ailerons
 
 The aileron is located at the rear of the upper base. This, in addition to being designed to give a more aesthetic touch to the hovercraft, has the function of balancing it while its in motion, achieving greater stabilization in turns and in any other movement that is going to be performed.
 
@@ -93,7 +104,7 @@ The aileron is located at the rear of the upper base. This, in addition to being
   <img width="280" height="200" src="https://github.com/aleon2020/Mecatronica-Proyecto/blob/main/media/FreeCAD%20wiki%20images/Imagen%20Placa%20Final%20FreeCAD.png?raw=true/">
 </p>
 
-### 3.3 Cylinders
+### 4.3 Cylinders
 
 This cylinder and its cover are located in the upper central part of the hovercraft. 
 
@@ -108,19 +119,19 @@ The interior of the cylinder is reserved for the propeller that provides propuls
   <img width="280" height="200" src="https://github.com/aleon2020/Mecatronica-Proyecto/blob/main/media/FreeCAD%20wiki%20images/Imagen%20Tapa%20Cilindro%20FreeCAD.png?raw=true/">
 </p>
 
-## 4. Electric design
+## 5. Electric design
 
 "DESCRIPCIÓN"
 
 "IMAGEN ESQUEMA DEL CIRCUITO UTILIZADO (PLACA, SENSORES, ETC)"
 
-## 5. Software design
+## 6. Software design
 
 "DESCRIPCIÓN"
 
 "SNIPPETS DE CÓDIGO IMPORTANTES"
 
-## 6. Functionality tests
+## 7. Functionality tests
 
 Below are several videos referring to different tests carried out throughout the construction of our project, from initial operating tests to a demo of the complete vehicle already in operation:
 
