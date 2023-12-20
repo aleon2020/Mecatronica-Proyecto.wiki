@@ -138,7 +138,9 @@ This will be the hovercraft connection diagram. It is important to highlight.
 o The VCC channel is to supply power to the receiver itself and is not required for its operation, since the power from the connected motors will already provide the power it needs.
 
 o Channel 3 will be connected to the lift motor and will be controlled by raising and lowering the left joystick.
+
 o Channel 2 will be connected to the propulsion motor and will be controlled with the right joystick when raising and lowering.
+
 o Channel 1 will be connected to the servo and controlled with the right joystick when moving from left to right.
 
 ## 6. Software design
