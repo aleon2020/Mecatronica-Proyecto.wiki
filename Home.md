@@ -58,8 +58,9 @@ IMPORTANT: The price of the materials is indicative, you are free to obtain the 
 ## 3. Theoretical operation
 
 <p align="center">
-  <img src="https://github.com/aleon2020/Mecatronica-Proyecto/blob/main/media/Inkscape%20wiki%20images/Dimensiones%20Bases.png?raw=true/">
+  <img src="https://github.com/aleon2020/Mecatronica-Proyecto/assets/98589920/596a6077-07cc-4f17-8814-d40506a08438?raw=true/">
 </p>
+
 
 
  
