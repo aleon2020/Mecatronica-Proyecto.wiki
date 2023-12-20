@@ -136,6 +136,7 @@ This will be the hovercraft connection diagram. It is important to highlight.
 - We have 2 three-phase brushless motors (used in drones or RC vehicles) they have 3 pins (one for each phase) that will be connected directly to the ESC controller. The ESC controller will be responsible for controlling the speed of the motor, since the motor is alternating current. This also has 3 pins. Two will be connected to the power supply and supply power to the motor, and the third to a corresponding channel on the receiver.
 - The FS-IA6B receiver has 6 channels and one power channel:
 o The VCC channel is to supply power to the receiver itself and is not required for its operation, since the power from the connected motors will already provide the power it needs.
+
 o Channel 3 will be connected to the lift motor and will be controlled by raising and lowering the left joystick.
 o Channel 2 will be connected to the propulsion motor and will be controlled with the right joystick when raising and lowering.
 o Channel 1 will be connected to the servo and controlled with the right joystick when moving from left to right.
