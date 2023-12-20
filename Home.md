@@ -69,7 +69,7 @@ Lift: The central engine is responsible for generating a downward jet of air tha
 Propulsion: The motor located at the rear of the hovercraft generates a horizontal jet of air that generates a force that propels the vehicle forward. Subsequently, to control the direction of air flow, an aileron is placed behind the engine and depending on its inclination, the vehicle rotates in that direction.
 
 <p align="center">
-  <img src="https://github.com/aleon2020/Mecatronica-Proyecto/blob/main/media/aleron.jpg?raw=true/">
+  <img src="https://github.com/aleon2020/Mecatronica-Proyecto/blob/main/media/Functionality%20tests%20and%20GIFs/Esquema%20Aler%C3%B3n.jpg?raw=true/">
 </p>
 
 ## 4.Mechanical design
@@ -127,7 +127,9 @@ The interior of the cylinder is reserved for the propeller that provides propuls
 
 ## 5. Electric design
 
-![bitmap](https://github.com/aleon2020/Mecatronica-Proyecto/assets/98589920/1d35097b-7576-4206-8255-ab03c7aaa3d9)
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-Proyecto/blob/main/media/Functionality%20tests%20and%20GIFs/Esquema%20Circuito%20El%C3%A9ctrico.png?raw=true/">
+</p>
 
 This will be the hovercraft connection diagram. It is important to highlight.
 
@@ -142,7 +144,9 @@ This will be the hovercraft connection diagram. It is important to highlight.
     - Channel 2 will be connected to the propulsion motor and will be controlled with the right joystick when raising and lowering.
     - Channel 1 will be connected to the servo and controlled with the right joystick when moving from left to right.
 
-![canales](https://github.com/aleon2020/Mecatronica-Proyecto/assets/98589920/fe833839-f6e6-420e-81a7-9443fd5907fc)
+<p align="center">
+  <img src="https://github.com/aleon2020/Mecatronica-Proyecto/blob/main/media/Functionality%20tests%20and%20GIFs/Esquema%20Funcionalidad%20Mando.png?raw=true/">
+</p>
 
 ## 6. Software design
 
